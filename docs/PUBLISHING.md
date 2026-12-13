@@ -11,7 +11,7 @@ DSH 插件市场（dshmarket）**只允许安装 awesome-dsh-plugin 精选列表
 | 代码推到 GitHub `main`（含 `lib/` 构建产物） | ✅ 已完成 |
 | `package.json` 的 `repository` / `homepage` / `bugs` / `author` | ✅ 已指向 `AwenJackson/dsh-volc-balance-card` |
 | GitHub topic `dsh-plugin` | ✅ 已加（另加 `dsh`、`deepseek-harness`、`volcengine`、`balance`、`sidebar`） |
-| Release `v0.2.3` + 资产 `dsh-volc-balance-card.tgz` | ✅ [已发布](https://github.com/AwenJackson/dsh-volc-balance-card/releases/latest/download/dsh-volc-balance-card.tgz)（`latest/download` 现解析到 0.2.3） |
+| Release `v0.2.4` + 资产 `dsh-volc-balance-card.tgz` | ✅ [已发布](https://github.com/AwenJackson/dsh-volc-balance-card/releases/latest/download/dsh-volc-balance-card.tgz)（`latest/download` 现解析到 0.2.4） |
 | 投稿 yml | ✅ `market/AwenJackson__dsh-volc-balance-card.yml`，与上游 `data/plugins/AwenJackson__dsh-volc-balance-card.yml` 一致 |
 | 仓库创建满 1 天 | ✅ 仓库创建于 2026-11-13 12:25(+08:00) |
 | 提 PR 到 awesome-dsh-plugin | ✅ 已合并：[#15140](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/15140)（2026-11-14） |
