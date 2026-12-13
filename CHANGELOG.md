@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.4
+
+Support for DeepSeek Harness 0.3.x. No behavior changes.
+
+- `engines.dsh`, `dsh.compatibility.dsh` and every `@deepseek-ai/dsh-*` peer range now accept `>=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0`, so DSH `0.3.0-rc.1` is no longer rejected by the host compatibility gate (verified against `0.3.0-rc.1`).
+- README compatibility section updated to the new range and records `0.3.0-rc.1` as exercised.
+- `files` now ships `LICENSE` alongside `NOTICE`.
+
 ## 0.2.3
 
 Agent Plan row is now always visible, and an unsubscribed account reads as a state instead of a failure.

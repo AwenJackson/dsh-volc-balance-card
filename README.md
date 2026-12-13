@@ -85,9 +85,9 @@ No telemetry, no analytics, no third-party endpoints. The browser side receives 
 
 ## Compatibility
 
-- DSH `>=0.2.0-rc.1 <0.3.0-0` (declared in `engines.dsh` and `dsh.compatibility.dsh`).
+- DSH `>=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0` (declared in `engines.dsh` and `dsh.compatibility.dsh`).
 - The DSH packages this card binds to (`@deepseek-ai/dsh-credentials` for the host side, plus the four client modules listed in `dsh.client.inject`) are declared in `peerDependencies` with the same range, so registries and tooling that read the manifest can see what the plugin expects. They are marked optional: they are provided by the DSH runtime, not installed by npm.
-- Releases actually exercised: `0.2.2-rc.1`, `0.2.2-rc.2`, `0.2.2-rc.3` (listed in `dsh.compatibility.dshReleases`).
+- Releases actually exercised: `0.2.2-rc.3`, `0.3.0-rc.1` (listed in `dsh.compatibility.dshReleases`).
 - Node.js `>=20`.
 - Desktop and web profiles; the card registers into the `sidebar.footer.action` slot.
 
