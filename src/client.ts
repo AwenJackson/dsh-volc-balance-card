@@ -1023,7 +1023,7 @@
 					React.createElement("button", { className: "dsh-setting-reset", type: "button", onClick: onReset }, t("resetDefaults"))));
 		}
 
-		const inject = ["slots", "timer", "connection", "locale"];
+		const inject = ["slots", "std:timer", "connection", "locale"];
 
 		function apply(ctx) {
 			// Standard cordis effect: setup runs now, the RETURNED function is the

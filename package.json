@@ -1,6 +1,6 @@
 {
   "name": "dsh-volc-balance-card",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Volcengine account balance and Ark plan quota card for DeepSeek Harness: a persistent sidebar-footer card showing the recharge balance (Billing QueryBalanceAcct) and Ark Agent/Coding plan windows, with an in-card AK/SK setup and per-provider display toggles.",
   "type": "module",
   "main": "lib/index.js",
@@ -28,11 +28,11 @@
     "prepublishOnly": "node scripts/check-package.mjs --strict"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-credentials": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-connection": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-locale": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-cordis-client-runner": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-credentials": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-connection": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-locale": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-cordis-client-runner": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
     "react": "*"
   },
   "peerDependenciesMeta": {
@@ -73,12 +73,13 @@
       "immediately": true
     },
     "compatibility": {
-      "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+      "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
       "dshReleases": {
         "0.2.2-rc.1": "compatible",
         "0.2.2-rc.2": "compatible",
         "0.2.2-rc.3": "compatible",
-        "0.3.0-rc.1": "compatible"
+        "0.3.0-rc.1": "compatible",
+        "0.4.0-rc.1": "compatible"
       }
     }
   },
@@ -110,7 +111,7 @@
   "license": "MIT",
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+    "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
   },
   "os": [
     "darwin",

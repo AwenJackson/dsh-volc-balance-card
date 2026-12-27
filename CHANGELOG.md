@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.5
+
+Support for DeepSeek Harness 0.4.x. No behavior changes.
+
+- `engines.dsh`, `dsh.compatibility.dsh` and every `@deepseek-ai/dsh-*` peer range now also accept `>=0.4.0-0 <0.5.0-0`, so DSH `0.4.0-rc.1` is no longer rejected by the host compatibility gate (verified against `0.4.0-rc.1`).
+- The client inject key is updated to `std:timer` (the DSH client timer service) so the settings card registers correctly on DSH 0.4.x.
+- README compatibility section updated to the new range and records `0.4.0-rc.1` as exercised.
+
 ## 0.2.4
 
 Support for DeepSeek Harness 0.3.x. No behavior changes.
